@@ -1,0 +1,6 @@
+{
+  "name": "EcoLoop AI",
+  "description": "Smart Plastic Collection, Rewards & Circular Recycling Ecosystem connecting citizens, collection teams, recycling units, and customers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
